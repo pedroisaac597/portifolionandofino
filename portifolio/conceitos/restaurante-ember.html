@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <title>Ember — Clean Elegant Food</title>
+    <link rel="stylesheet" href="../css/ember.css?v=20260914" />
+  </head>
+  <body>
+    <div class="demo-bar">
+      <div class="wrap demo-bar__row">
+        <span>Exemplo · Restaurante · Clean Elegant Food</span>
+        <span><a href="restaurante.html">← Voltar</a> · <a href="../index.html">Nexo Digital</a></span>
+      </div>
+    </div>
+
+    <header class="top">
+      <div class="wrap top__row">
+        <a class="mark" href="#home">ember</a>
+        <nav class="menu">
+          <a href="#home">Home</a>
+          <a href="#dishes">Pratos</a>
+          <a href="#story">Sobre</a>
+          <a href="#book">Reserva</a>
+        </nav>
+        <a class="pill" href="#book">Reservar</a>
+      </div>
+    </header>
+
+    <section class="banner" id="home">
+      <div class="wrap banner__row">
+        <div class="banner__text">
+          <p class="banner__tag">Fresh · Seasonal · Elegant</p>
+          <h1>
+            Sabores limpos
+            <em>para o dia a dia</em>
+          </h1>
+          <p class="banner__desc">
+            Cozinha leve com ingredientes frescos. Uma experiência clean,
+            elegante e feita para você voltar.
+          </p>
+          <div class="banner__actions">
+            <a class="pill" href="#book">Reservar mesa</a>
+            <a class="link" href="#dishes">Explorar pratos →</a>
+          </div>
+        </div>
+
+        <div class="banner__visual" data-ember-slider>
+          <div class="orbit" aria-hidden="true"></div>
+          <div class="orbit orbit--2" aria-hidden="true"></div>
+
+          <div class="plate-track">
+            <figure class="plate is-on" data-slide>
+              <img src="../assets/restaurante/prato-2.jpg" alt="Salmão Ember" />
+            </figure>
+            <figure class="plate" data-slide>
+              <img src="../assets/restaurante/prato-1.jpg" alt="Garden Bowl" />
+            </figure>
+            <figure class="plate" data-slide>
+              <img src="../assets/restaurante/prato-3.jpg" alt="Soft Velvet" />
+            </figure>
+          </div>
+
+          <div class="plate-shadow" aria-hidden="true"></div>
+
+          <div class="slide-info">
+            <p class="slide-info__name">Salmão Ember</p>
+            <p class="slide-info__price">R$ 118</p>
+          </div>
+
+          <div class="slide-nav">
+            <button type="button" data-prev aria-label="Anterior">‹</button>
+            <button type="button" data-next aria-label="Próximo">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="wrap features__row">
+        <article>
+          <strong>01</strong>
+          <h3>Ingredientes frescos</h3>
+          <p>Seleção diária de produtores locais.</p>
+        </article>
+        <article>
+          <strong>02</strong>
+          <h3>Pratos sazonais</h3>
+          <p>Cardápio que muda com a estação.</p>
+        </article>
+        <article>
+          <strong>03</strong>
+          <h3>Ambiente clean</h3>
+          <p>Espaço claro, calmo e acolhedor.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="dishes" id="dishes">
+      <div class="wrap">
+        <div class="dishes__head">
+          <h2>Pratos em destaque</h2>
+          <p>Os favoritos da casa neste mês.</p>
+        </div>
+
+        <div class="dishes__grid">
+          <article class="food" data-reveal>
+            <div class="food__img">
+              <img src="../assets/restaurante/prato-1.jpg" alt="Garden Bowl" loading="lazy" />
+            </div>
+            <h3>Garden Bowl</h3>
+            <p>Entrada leve com folhas e emulsão cítrica.</p>
+            <span>R$ 58</span>
+          </article>
+          <article class="food" data-reveal>
+            <div class="food__img">
+              <img src="../assets/restaurante/prato-2.jpg" alt="Salmão Ember" loading="lazy" />
+            </div>
+            <h3>Salmão Ember</h3>
+            <p>Salmão selado com redução de laranja.</p>
+            <span>R$ 118</span>
+          </article>
+          <article class="food" data-reveal>
+            <div class="food__img">
+              <img src="../assets/restaurante/prato-3.jpg" alt="Soft Velvet" loading="lazy" />
+            </div>
+            <h3>Soft Velvet</h3>
+            <p>Sobremesa cremosa com frutas vermelhas.</p>
+            <span>R$ 48</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="wrap story__row">
+        <div class="story__media">
+          <img src="../assets/restaurante/hero.jpg" alt="Ambiente Ember" loading="lazy" />
+        </div>
+        <div class="story__copy">
+          <p class="banner__tag">Nossa casa</p>
+          <h2>Elegante sem complicar.</h2>
+          <p>
+            A Ember é um restaurante contemporâneo com foco em leveza e
+            apresentação. Ideal para almoços, encontros e jantares tranquilos.
+          </p>
+          <ul>
+            <li>Terça a domingo · 12h–23h</li>
+            <li>Rua das Flores, 210 — São Paulo</li>
+            <li>Reservas pelo WhatsApp</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="book" id="book">
+      <div class="wrap book__box">
+        <div>
+          <h2>Reserve sua mesa</h2>
+          <p>Confirmamos em minutos. Mesas limitadas por horário.</p>
+        </div>
+        <a class="pill pill--dark" href="#">WhatsApp · (11) 98765-4321</a>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div class="wrap foot__row">
+        <strong>ember</strong>
+        <p>© 2026 Ember · Clean Elegant Food</p>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const root = document.querySelector("[data-ember-slider]");
+        if (!root) return;
+
+        const slides = [...root.querySelectorAll("[data-slide]")];
+        const nameEl = root.querySelector(".slide-info__name");
+        const priceEl = root.querySelector(".slide-info__price");
+        const prev = root.querySelector("[data-prev]");
+        const next = root.querySelector("[data-next]");
+
+        const meta = [
+          { name: "Salmão Ember", price: "R$ 118" },
+          { name: "Garden Bowl", price: "R$ 58" },
+          { name: "Soft Velvet", price: "R$ 48" },
+        ];
+
+        let i = 0;
+        let timer;
+
+        function show(n) {
+          slides[i].classList.remove("is-on");
+          i = (n + slides.length) % slides.length;
+          slides[i].classList.add("is-on");
+          nameEl.textContent = meta[i].name;
+          priceEl.textContent = meta[i].price;
+        }
+
+        function play() {
+          timer = setInterval(() => show(i + 1), 3200);
+        }
+
+        prev.addEventListener("click", () => {
+          clearInterval(timer);
+          show(i - 1);
+          play();
+        });
+        next.addEventListener("click", () => {
+          clearInterval(timer);
+          show(i + 1);
+          play();
+        });
+
+        play();
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DriveNow — Classificados de carros</title>
+    <link rel="stylesheet" href="../css/concessionaria-rental.css" />
+  </head>
+  <body>
+    <div class="demo-bar">
+      <div class="container demo-bar__inner">
+        <span>Exemplo · Concessionária · Classificados</span>
+        <span><a href="concessionaria.html">← Voltar</a> · <a href="../index.html">Nexo Digital</a></span>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="#inicio">
+          <span class="logo__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 17h14v-5H5v5Z"/>
+              <path d="M7 12 5 7h14l-2 5"/>
+              <circle cx="7.5" cy="17" r="1.5"/>
+              <circle cx="16.5" cy="17" r="1.5"/>
+            </svg>
+          </span>
+          DriveNow
+        </a>
+
+        <nav class="nav" aria-label="Principal">
+          <a href="#inicio">Início</a>
+          <a href="#anuncios">Comprar</a>
+          <a href="#vender">Vender</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <div class="header__actions">
+          <a class="header__login" href="#contato">Entrar</a>
+          <a class="btn btn-primary" href="#vender">Anunciar veículo</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="hero__badge">+2.400 veículos à venda</p>
+            <h1>Encontre o carro ideal para você</h1>
+            <p class="hero__text">
+              Compre com segurança em um dos maiores classificados do Brasil.
+              Filtre por marca, modelo, preço e ano — e fale direto com o vendedor.
+            </p>
+          </div>
+
+          <form class="search" action="#anuncios">
+            <h2>Buscar veículos</h2>
+            <div class="search__grid">
+              <label>
+                Marca
+                <select>
+                  <option>Todas as marcas</option>
+                  <option>Chevrolet</option>
+                  <option>Fiat</option>
+                  <option>Honda</option>
+                  <option>Jeep</option>
+                  <option>Toyota</option>
+                  <option>Volkswagen</option>
+                </select>
+              </label>
+              <label>
+                Modelo
+                <input type="text" placeholder="Ex: Corolla, Compass..." />
+              </label>
+              <label>
+                Preço até
+                <select>
+                  <option>Qualquer preço</option>
+                  <option>R$ 50.000</option>
+                  <option>R$ 100.000</option>
+                  <option>R$ 150.000</option>
+                  <option>R$ 200.000</option>
+                  <option>R$ 300.000+</option>
+                </select>
+              </label>
+              <label>
+                Ano a partir de
+                <select>
+                  <option>Qualquer ano</option>
+                  <option>2024</option>
+                  <option>2022</option>
+                  <option>2020</option>
+                  <option>2018</option>
+                </select>
+              </label>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="m20 20-3.5-3.5"/>
+              </svg>
+              Buscar veículos
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <section class="categories">
+        <div class="container categories__inner">
+          <button class="category is-active" type="button">Todos</button>
+          <button class="category" type="button">SUV</button>
+          <button class="category" type="button">Sedan</button>
+          <button class="category" type="button">Hatch</button>
+          <button class="category" type="button">Pick-up</button>
+          <button class="category" type="button">Esportivo</button>
+        </div>
+      </section>
+
+      <section class="section" id="anuncios">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2>Anúncios em destaque</h2>
+              <p>Veículos revisados com fotos reais e preço transparente.</p>
+            </div>
+            <a class="section__link" href="#contato">Ver todos →</a>
+          </div>
+
+          <div class="listings">
+            <article class="listing" data-reveal>
+              <div class="listing__media">
+                <img src="../assets/concessionaria/veiculo-2.jpg" alt="Jeep Compass 2023" loading="lazy" />
+                <span class="listing__badge">Destaque</span>
+                <button class="listing__fav" type="button" aria-label="Salvar anúncio">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                  </svg>
+                </button>
+              </div>
+              <div class="listing__body">
+                <p class="listing__tag">SUV · Flex · Automático</p>
+                <h3>Jeep Compass Longitude</h3>
+                <ul class="listing__specs">
+                  <li>2023</li>
+                  <li>15.000 km</li>
+                  <li>IPVA pago</li>
+                </ul>
+                <div class="listing__footer">
+                  <div>
+                    <strong class="listing__price">R$ 164.900</strong>
+                    <span class="listing__location">São Paulo, SP</span>
+                  </div>
+                  <a class="btn btn-outline" href="#contato">Ver anúncio</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="listing" data-reveal>
+              <div class="listing__media">
+                <img src="../assets/concessionaria/veiculo-3.jpg" alt="Toyota Corolla Hybrid 2024" loading="lazy" />
+                <button class="listing__fav" type="button" aria-label="Salvar anúncio">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                  </svg>
+                </button>
+              </div>
+              <div class="listing__body">
+                <p class="listing__tag">Sedan · Híbrido · Automático</p>
+                <h3>Toyota Corolla Altis Hybrid</h3>
+                <ul class="listing__specs">
+                  <li>2024</li>
+                  <li>8.000 km</li>
+                  <li>Garantia fábrica</li>
+                </ul>
+                <div class="listing__footer">
+                  <div>
+                    <strong class="listing__price">R$ 198.500</strong>
+                    <span class="listing__location">Campinas, SP</span>
+                  </div>
+                  <a class="btn btn-outline" href="#contato">Ver anúncio</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="listing" data-reveal>
+              <div class="listing__media">
+                <img src="../assets/concessionaria/veiculo-1.jpg" alt="Chevrolet Camaro 2022" loading="lazy" />
+                <span class="listing__badge listing__badge--hot">Oferta</span>
+                <button class="listing__fav" type="button" aria-label="Salvar anúncio">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                  </svg>
+                </button>
+              </div>
+              <div class="listing__body">
+                <p class="listing__tag">Esportivo · Turbo · Automático</p>
+                <h3>Chevrolet Camaro 2.0 Turbo</h3>
+                <ul class="listing__specs">
+                  <li>2022</li>
+                  <li>28.000 km</li>
+                  <li>Único dono</li>
+                </ul>
+                <div class="listing__footer">
+                  <div>
+                    <strong class="listing__price">R$ 289.900</strong>
+                    <span class="listing__location">São Paulo, SP</span>
+                  </div>
+                  <a class="btn btn-outline" href="#contato">Ver anúncio</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="listing" data-reveal>
+              <div class="listing__media">
+                <img src="../assets/concessionaria/hero.jpg" alt="Honda Civic 2021" loading="lazy" />
+                <button class="listing__fav" type="button" aria-label="Salvar anúncio">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                  </svg>
+                </button>
+              </div>
+              <div class="listing__body">
+                <p class="listing__tag">Sedan · Flex · Automático</p>
+                <h3>Honda Civic EXL 2.0</h3>
+                <ul class="listing__specs">
+                  <li>2021</li>
+                  <li>42.000 km</li>
+                  <li>Revisões em dia</li>
+                </ul>
+                <div class="listing__footer">
+                  <div>
+                    <strong class="listing__price">R$ 132.900</strong>
+                    <span class="listing__location">Guarulhos, SP</span>
+                  </div>
+                  <a class="btn btn-outline" href="#contato">Ver anúncio</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="sobre">
+        <div class="container">
+          <div class="section__title">
+            <h2>Por que comprar na DriveNow?</h2>
+            <p>Tudo que você precisa para fechar negócio com tranquilidade.</p>
+          </div>
+
+          <div class="benefits">
+            <article class="benefit" data-reveal>
+              <div class="benefit__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <h3>Anúncios verificados</h3>
+              <p>Documentação conferida e histórico do veículo disponível antes da visita.</p>
+            </article>
+            <article class="benefit" data-reveal>
+              <div class="benefit__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="5" width="20" height="14" rx="2"/>
+                  <path d="M2 10h20"/>
+                </svg>
+              </div>
+              <h3>Financiamento facilitado</h3>
+              <p>Simule parcelas online e aprove crédito em poucos minutos.</p>
+            </article>
+            <article class="benefit" data-reveal>
+              <div class="benefit__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 3h5v5"/><path d="M8 3H3v5"/><path d="M16 21h5v-5"/><path d="M8 21H3v-5"/>
+                </svg>
+              </div>
+              <h3>Troca na hora</h3>
+              <p>Avaliamos seu usado e abatemos o valor na compra do novo carro.</p>
+            </article>
+            <article class="benefit" data-reveal>
+              <div class="benefit__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <h3>Contato direto</h3>
+              <p>Fale com o vendedor por WhatsApp sem intermediários desnecessários.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="sell" id="vender">
+        <div class="container sell__inner">
+          <div class="sell__copy">
+            <h2>Quer vender seu carro?</h2>
+            <p>
+              Anuncie em minutos, alcance milhares de compradores e receba propostas
+              pelo WhatsApp. Plano gratuito para o primeiro anúncio.
+            </p>
+            <a class="btn btn-white" href="#contato">Anunciar meu veículo</a>
+          </div>
+          <div class="sell__stats">
+            <div>
+              <strong>2.4k+</strong>
+              <span>Veículos ativos</span>
+            </div>
+            <div>
+              <strong>18k</strong>
+              <span>Vendas no último ano</span>
+            </div>
+            <div>
+              <strong>4.8★</strong>
+              <span>Avaliação média</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contato">
+        <div class="container contact">
+          <div class="contact__info">
+            <h2>Fale com a DriveNow</h2>
+            <p>
+              Dúvidas sobre um anúncio, financiamento ou como vender seu veículo?
+              Nossa equipe responde rápido.
+            </p>
+            <div class="contact__details">
+              <span>📍 Av. Automotiva, 1200 — São Paulo, SP</span>
+              <span>🕐 Seg–Sáb · 8h às 20h</span>
+              <span>📞 (11) 98765-4321</span>
+            </div>
+          </div>
+
+          <form class="contact__form" action="#">
+            <label>
+              Nome completo
+              <input type="text" placeholder="Seu nome" />
+            </label>
+            <label>
+              Telefone / WhatsApp
+              <input type="tel" placeholder="(11) 90000-0000" />
+            </label>
+            <label>
+              Mensagem
+              <textarea placeholder="Qual veículo você procura?"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Enviar mensagem</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <strong>DriveNow</strong>
+          <p>Classificados de carros · Compre e venda com segurança</p>
+        </div>
+        <p>© 2026 DriveNow. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>

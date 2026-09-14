@@ -3,11 +3,11 @@
 :root {
   --bg: #f4fafc;
   --ink: #14303a;
-  --muted: #5a7882;
+  --muted: #455f68;
   --line: rgba(20, 48, 58, 0.12);
-  --teal: #1f7a8c;
-  --teal-deep: #14505c;
-  --foam: #dff3f7;
+  --teal: #1597ad;
+  --teal-deep: #0d6574;
+  --foam: #c8f0f7;
   --white: #ffffff;
   --font-display: "Cormorant Garamond", serif;
   --font-body: "Outfit", sans-serif;
@@ -25,10 +25,14 @@
 body {
   font-family: var(--font-body);
   background:
-    radial-gradient(ellipse 70% 45% at 90% 0%, rgba(31, 122, 140, 0.12), transparent 55%),
-    linear-gradient(180deg, #eef8fb 0%, var(--bg) 35%, #e8f4f7 100%);
+    radial-gradient(ellipse 70% 45% at 90% 0%, rgba(21, 151, 173, 0.18), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 0% 100%, rgba(13, 101, 116, 0.1), transparent 50%),
+    linear-gradient(180deg, #eef8fb 0%, var(--bg) 35%, #e0f2f7 100%);
   color: var(--ink);
   line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 a {
@@ -47,7 +51,7 @@ a {
   font-family: "DM Sans", var(--font-body), sans-serif;
   font-size: 0.84rem;
   padding: 0.7rem 0;
-  border-bottom: 1px solid rgba(20, 48, 58, 0.12);
+  border-bottom: 3px solid var(--teal);
 }
 
 .demo-bar__inner {
@@ -59,8 +63,12 @@ a {
 }
 
 .demo-bar a {
-  color: #14505c;
+  color: var(--teal);
   font-weight: 600;
+}
+
+.demo-bar a:hover {
+  color: var(--teal-deep);
 }
 
 .nav {
@@ -116,13 +124,18 @@ a {
   transform: translateY(-2px);
 }
 
+.nav-links a:hover {
+  color: var(--teal);
+}
+
 .btn-primary {
-  background: var(--teal);
+  background: linear-gradient(135deg, #18a8bf 0%, var(--teal) 100%);
   color: white;
+  box-shadow: 0 10px 24px rgba(21, 151, 173, 0.25);
 }
 
 .btn-primary:hover {
-  background: var(--teal-deep);
+  background: linear-gradient(135deg, #1cb4cc 0%, var(--teal-deep) 100%);
 }
 
 .btn-soft {
@@ -176,6 +189,7 @@ a {
   position: relative;
   overflow: hidden;
   animation: rise 1s var(--ease) 0.15s both;
+  box-shadow: 0 20px 40px rgba(13, 101, 116, 0.18);
 }
 
 .hero__art img {
@@ -190,14 +204,17 @@ a {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 35%, rgba(20, 48, 58, 0.55));
+  background:
+    linear-gradient(135deg, rgba(21, 151, 173, 0.2) 0%, transparent 50%),
+    linear-gradient(180deg, transparent 35%, rgba(20, 48, 58, 0.58));
   z-index: 1;
 }
 
 .hero__art-card {
-  background: rgba(255, 255, 255, 0.16);
+  background: rgba(20, 48, 58, 0.55);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.25);
+  border-left: 4px solid var(--teal);
   border-radius: 16px;
   padding: 1rem 1.15rem;
   max-width: 240px;
@@ -238,19 +255,24 @@ a {
 }
 
 .service {
-  background: rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.85);
   border: 1px solid var(--line);
   border-radius: 18px;
   padding: 0;
   overflow: hidden;
   opacity: 0;
   transform: translateY(18px);
-  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease), box-shadow 0.3s, border-color 0.3s;
 }
 
 .service.is-visible {
   opacity: 1;
   transform: none;
+}
+
+.service:hover {
+  border-color: rgba(21, 151, 173, 0.35);
+  box-shadow: 0 16px 32px rgba(21, 151, 173, 0.12);
 }
 
 .service img {
@@ -274,10 +296,13 @@ a {
 .trust {
   display: grid;
   gap: 1.25rem;
-  background: var(--ink);
+  background:
+    radial-gradient(ellipse 80% 70% at 100% 0%, rgba(21, 151, 173, 0.35), transparent 55%),
+    linear-gradient(135deg, #14303a 0%, #0d4a58 100%);
   color: white;
   border-radius: 24px;
   padding: clamp(1.75rem, 4vw, 2.5rem);
+  box-shadow: 0 20px 40px rgba(13, 101, 116, 0.2);
 }
 
 .trust h2 {
@@ -296,10 +321,11 @@ a {
   display: block;
   font-size: 1.5rem;
   font-family: var(--font-display);
+  color: var(--foam);
 }
 
 .trust-item span {
-  opacity: 0.7;
+  opacity: 0.88;
   font-size: 0.9rem;
 }
 
@@ -347,7 +373,7 @@ a {
   }
 
   .services {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .trust {
@@ -357,5 +383,30 @@ a {
 
   .trust-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .services {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .nav__inner {
+    flex-wrap: wrap;
+  }
+
+  .hero__grid {
+    gap: 1.5rem;
+  }
+
+  .services {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
   }
 }

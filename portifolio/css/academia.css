@@ -3,7 +3,7 @@
 :root {
   --bg: #111111;
   --ink: #f4f1ec;
-  --muted: rgba(244, 241, 236, 0.68);
+  --muted: rgba(244, 241, 236, 0.86);
   --line: rgba(244, 241, 236, 0.14);
   --flame: #ff4d1c;
   --flame-soft: #ff7a4d;
@@ -29,6 +29,9 @@ body {
     var(--bg);
   color: var(--ink);
   line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 a {
@@ -42,10 +45,11 @@ a {
 }
 
 .demo-bar {
-  background: #f3efe6;
-  color: #0e1a17;
+  background: #1a1a1a;
+  color: #f4f1ec;
   font-size: 0.84rem;
   padding: 0.7rem 0;
+  border-bottom: 3px solid var(--flame);
 }
 
 .demo-bar__inner {
@@ -57,8 +61,12 @@ a {
 }
 
 .demo-bar a {
-  color: #1f6b4a;
+  color: var(--flame-soft);
   font-weight: 700;
+}
+
+.demo-bar a:hover {
+  color: #fff;
 }
 
 .nav {
@@ -113,13 +121,18 @@ a {
   transform: translateY(-2px);
 }
 
+.nav-links a:hover {
+  color: var(--flame);
+}
+
 .btn-primary {
-  background: var(--flame);
+  background: linear-gradient(135deg, #ff5c2e 0%, var(--flame) 100%);
   color: #111;
+  box-shadow: 0 10px 24px rgba(255, 77, 28, 0.3);
 }
 
 .btn-primary:hover {
-  background: var(--flame-soft);
+  background: linear-gradient(135deg, #ff7347 0%, var(--flame-soft) 100%);
 }
 
 .btn-ghost {
@@ -235,6 +248,11 @@ a {
   gap: 1rem;
 }
 
+.plan:hover {
+  border-color: rgba(255, 77, 28, 0.4);
+  box-shadow: 0 12px 28px rgba(255, 77, 28, 0.15);
+}
+
 .plan {
   background: var(--steel);
   padding: 0;
@@ -242,7 +260,7 @@ a {
   overflow: hidden;
   opacity: 0;
   transform: translateY(20px);
-  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease), border-color 0.3s, box-shadow 0.3s;
 }
 
 .plan.is-visible {
@@ -274,6 +292,7 @@ a {
   font-size: 2rem;
   font-weight: 800;
   margin: 0.6rem 1.4rem 0.4rem;
+  color: var(--flame-soft);
 }
 
 .plan p:last-child {
@@ -364,6 +383,29 @@ a {
   }
 
   .plans {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .plans {
     grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: auto;
+    padding-bottom: 2rem;
+  }
+
+  .section__head h2,
+  .cta h2 {
+    font-size: clamp(1.8rem, 8vw, 2.4rem);
+  }
+
+  .class-row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
   }
 }

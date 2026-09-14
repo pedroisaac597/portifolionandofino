@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PULSE — Moda Gen Effects</title>
+    <link rel="stylesheet" href="../css/loja-wave.css" />
+  </head>
+  <body>
+    <div class="demo-bar">
+      <div class="container demo-bar__inner">
+        <span>Exemplo · Loja de roupas</span>
+        <span><a href="loja-roupas.html">← Voltar</a> · <a href="../index.html">Nexo Digital</a></span>
+      </div>
+    </div>
+
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="../assets/loja/hero.jpg" alt="" loading="eager" />
+      </div>
+      <div class="hero__fx hero__fx--vhs" aria-hidden="true"></div>
+      <div class="hero__fx hero__fx--heat" aria-hidden="true"></div>
+      <div class="hero__fx hero__fx--grain" aria-hidden="true"></div>
+
+      <header class="header">
+        <div class="container header__inner">
+          <a class="logo" href="#inicio">
+            <span class="logo__glitch" data-text="PULSE">PULSE</span>
+          </a>
+
+          <nav class="nav" aria-label="Principal">
+            <a href="#inicio">Início</a>
+            <a href="#colecao">Coleção</a>
+            <a href="#efeitos">Efeitos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+          </nav>
+
+          <div class="header__actions">
+            <a class="header__cart" href="#colecao" aria-label="Sacola">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <path d="M16 10a4 4 0 0 1-8 0"/>
+              </svg>
+            </a>
+            <a class="btn btn-cyan" href="#colecao">Ver drop</a>
+          </div>
+        </div>
+      </header>
+
+      <div class="container hero__content">
+        <p class="hero__badge">Gen Effects Vol. 1 · Coleção SS26</p>
+        <h1>
+          Moda em
+          <span class="glitch-text" data-text="camadas">camadas</span>
+        </h1>
+        <p class="hero__text">
+          Peças streetwear com estética experimental — glitch, halftone, VHS e
+          heat map aplicados em cada look. Vista a energia digital.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn-cyan" href="#colecao">Explorar coleção</a>
+          <a class="btn btn-outline" href="#efeitos">Ver efeitos</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <strong>10</strong>
+            <span>Efeitos visuais</span>
+          </div>
+          <div class="hero__stat">
+            <strong>24</strong>
+            <span>Peças exclusivas</span>
+          </div>
+          <div class="hero__stat">
+            <strong>SS26</strong>
+            <span>Drop limitado</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section class="section" id="colecao">
+        <div class="container">
+          <div class="section__title">
+            <p class="section__label">Drop SS26</p>
+            <h2>Peças em destaque</h2>
+            <p>Cada produto com um tratamento visual inspirado no Gen Effects Vol. 1.</p>
+          </div>
+
+          <div class="products">
+            <article class="product product--halftone" data-reveal>
+              <div class="product__media">
+                <img src="../assets/loja/look-1.jpg" alt="Jaqueta Neon Shell" loading="lazy" />
+                <span class="product__fx-label">Halftone</span>
+              </div>
+              <div class="product__body">
+                <p class="product__tag">Outerwear</p>
+                <h3>Neon Shell</h3>
+                <p>Jaqueta impermeável com acabamento dot print.</p>
+                <div class="product__footer">
+                  <strong>R$ 489</strong>
+                  <a class="product__link" href="#contato">Comprar</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product product--vhs" data-reveal>
+              <div class="product__media">
+                <img src="../assets/loja/look-2.jpg" alt="Kit Core Tee Pack" loading="lazy" />
+                <span class="product__fx-label">VHS Tracking</span>
+              </div>
+              <div class="product__body">
+                <p class="product__tag">Essentials</p>
+                <h3>Core Tee Pack</h3>
+                <p>Algodão premium · kit com 3 unidades.</p>
+                <div class="product__footer">
+                  <strong>R$ 219</strong>
+                  <a class="product__link" href="#contato">Comprar</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product product--heat" data-reveal>
+              <div class="product__media">
+                <img src="../assets/loja/look-3.jpg" alt="Conjunto Chrome Set" loading="lazy" />
+                <span class="product__fx-label">Heat Effect</span>
+              </div>
+              <div class="product__body">
+                <p class="product__tag">Night</p>
+                <h3>Chrome Set</h3>
+                <p>Conjunto party · edição limitada.</p>
+                <div class="product__footer">
+                  <strong>R$ 649</strong>
+                  <a class="product__link" href="#contato">Comprar</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product product--glitch" data-reveal>
+              <div class="product__media">
+                <img src="../assets/loja/look-4.jpg" alt="Boné Wave Cap" loading="lazy" />
+                <span class="product__fx-label">Glitch</span>
+              </div>
+              <div class="product__body">
+                <p class="product__tag">Access</p>
+                <h3>Wave Cap</h3>
+                <p>Boné structured · restock da temporada.</p>
+                <div class="product__footer">
+                  <strong>R$ 129</strong>
+                  <a class="product__link" href="#contato">Comprar</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dark" id="efeitos">
+        <div class="container">
+          <div class="section__title">
+            <p class="section__label">Gen Effects Vol. 1</p>
+            <h2>Biblioteca de efeitos</h2>
+            <p>
+              Dez tratamentos visuais do Figma Weave aplicados na identidade da
+              coleção — cada um editável, empilhável e pronto para campanha.
+            </p>
+          </div>
+
+          <div class="effects-grid">
+            <article class="fx-card" data-reveal>
+              <span class="fx-card__num">01</span>
+              <h3>Push-Processed Tri-X</h3>
+              <p>Grão de filme P&B com contraste alto e textura analógica.</p>
+            </article>
+            <article class="fx-card" data-reveal>
+              <span class="fx-card__num">02</span>
+              <h3>Scanner</h3>
+              <p>Linhas de varredura e distorção de digitalização.</p>
+            </article>
+            <article class="fx-card" data-reveal>
+              <span class="fx-card__num">03</span>
+              <h3>Moiré</h3>
+              <p>Padrões de interferência e ondas sobrepostas.</p>
+            </article>
+            <article class="fx-card" data-reveal>
+              <span class="fx-card__num">04</span>
+              <h3>Glitch</h3>
+              <p>Ruptura digital com split RGB e deslocamento.</p>
+            </article>
+            <article class="fx-card" data-reveal>
+              <span class="fx-card__num">05</span>
+              <h3>Halftone</h3>
+              <p>Pontos de meio-tom estilo impressão offset.</p>
+            </article>
+            <article class="fx-card" data-reveal>
+              <span class="fx-card__num">06</span>
+              <h3>Dot Print</h3>
+              <p>Trama de pontos CMYK para visual editorial.</p>
+            </article>
+            <article class="fx-card" data-reveal>
+              <span class="fx-card__num">07</span>
+              <h3>Gate Weave</h3>
+              <p>Textura de filme 35mm com bordas de gate.</p>
+            </article>
+            <article class="fx-card" data-reveal>
+              <span class="fx-card__num">08</span>
+              <h3>VHS Tracking</h3>
+              <p>Faixas de fita, cromática e ruído de fita VHS.</p>
+            </article>
+            <article class="fx-card" data-reveal>
+              <span class="fx-card__num">09</span>
+              <h3>Reeded Glass</h3>
+              <p>Vidro canelado com blur e reflexos verticais.</p>
+            </article>
+            <article class="fx-card" data-reveal>
+              <span class="fx-card__num">10</span>
+              <h3>Heat Effect</h3>
+              <p>Mapa térmico com gradiente infravermelho.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sobre">
+        <div class="container about">
+          <div class="about__media about__media--reeded">
+            <img src="../assets/loja/marca.jpg" alt="Campanha visual PULSE Gen Effects" loading="lazy" />
+          </div>
+          <div class="about__copy">
+            <p class="section__label">Sobre a PULSE</p>
+            <h2>Mais que roupa. Uma experiência visual.</h2>
+            <p>
+              A PULSE nasceu da interseção entre moda street e produção criativa
+              digital. Cada peça da coleção Gen Effects Vol. 1 foi pensada para
+              brilhar tanto na rua quanto no feed — com identidade forte e
+              presença imediata.
+            </p>
+            <ul>
+              <li>Produção limitada por drop</li>
+              <li>Envio para todo o Brasil</li>
+              <li>Troca fácil em até 7 dias</li>
+            </ul>
+            <a class="btn btn-cyan" href="#contato">Falar com a loja</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="depoimentos">
+        <div class="container">
+          <div class="section__title">
+            <h2>Quem já vestiu</h2>
+            <p>Depoimentos de quem comprou o drop anterior.</p>
+          </div>
+
+          <div class="testimonials">
+            <article class="testimonial" data-reveal>
+              <p class="testimonial__stars">★★★★★</p>
+              <p>“A jaqueta Neon Shell é insana. Qualidade top e o visual chama atenção de verdade.”</p>
+              <strong>— Lucas M.</strong>
+            </article>
+            <article class="testimonial" data-reveal>
+              <p class="testimonial__stars">★★★★★</p>
+              <p>“Comprei o pack de camisetas e o caimento é perfeito. Entrega rápida.”</p>
+              <strong>— Beatriz A.</strong>
+            </article>
+            <article class="testimonial" data-reveal>
+              <p class="testimonial__stars">★★★★★</p>
+              <p>“Marca diferente de tudo que já vi. Já quero o próximo drop.”</p>
+              <strong>— Rafael T.</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="contato">
+        <div class="container">
+          <div class="cta__box">
+            <p class="section__label">Drop SS26</p>
+            <h2>Garanta sua peça antes que <span>esgote</span></h2>
+            <p>Edição limitada. Atendimento rápido pelo WhatsApp.</p>
+            <a class="btn btn-cyan" href="#">Chamar no WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <strong>PULSE</strong>
+          <p>Gen Effects Vol. 1 · Moda experimental</p>
+        </div>
+        <p>Envio para todo o Brasil · WhatsApp (11) 98765-4321</p>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>

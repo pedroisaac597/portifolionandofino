@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoPrime — Loja de carros</title>
+    <link rel="stylesheet" href="../css/concessionaria-autoprime.css" />
+  </head>
+  <body>
+    <div class="demo-bar">
+      <div class="container demo-bar__inner">
+        <span>Exemplo · Concessionária · Loja de carros</span>
+        <span><a href="concessionaria.html">← Voltar</a> · <a href="../index.html">Nexo Digital</a></span>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="#inicio">
+          Auto<span>Prime</span>
+        </a>
+
+        <nav class="nav" aria-label="Principal">
+          <a href="#inicio">Início</a>
+          <a href="#estoque">Estoque</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <div class="header__actions">
+          <a class="header__phone" href="#contato">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            (11) 98765-4321
+          </a>
+          <a class="btn btn-primary" href="#contato">Agendar visita</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="../assets/concessionaria/hero.jpg" alt="" loading="eager" />
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__copy">
+          <p class="hero__badge">Seminovos &amp; zero km</p>
+          <h1>Encontre o carro dos seus sonhos</h1>
+          <p class="hero__text">
+            Estoque selecionado, financiamento facilitado e atendimento consultivo
+            para você sair de carro novo com total tranquilidade.
+          </p>
+        </div>
+
+        <form class="search" action="#estoque">
+          <h2>Buscar veículo</h2>
+          <div class="search__grid">
+            <label>
+              Marca
+              <select>
+                <option>Todas as marcas</option>
+                <option>Chevrolet</option>
+                <option>Honda</option>
+                <option>Jeep</option>
+                <option>Toyota</option>
+              </select>
+            </label>
+            <label>
+              Modelo
+              <input type="text" placeholder="Ex: Compass, Civic..." />
+            </label>
+            <label>
+              Ano
+              <select>
+                <option>Qualquer ano</option>
+                <option>2024</option>
+                <option>2023</option>
+                <option>2022</option>
+                <option>2021</option>
+              </select>
+            </label>
+            <label>
+              Preço até
+              <select>
+                <option>Qualquer valor</option>
+                <option>R$ 100.000</option>
+                <option>R$ 150.000</option>
+                <option>R$ 200.000</option>
+                <option>R$ 300.000+</option>
+              </select>
+            </label>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="m20 20-3.5-3.5"/>
+            </svg>
+            Buscar veículos
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section class="brands">
+      <div class="container brands__inner">
+        <span>Chevrolet</span>
+        <span>Fiat</span>
+        <span>Honda</span>
+        <span>Jeep</span>
+        <span>Toyota</span>
+        <span>Volkswagen</span>
+        <span>Hyundai</span>
+      </div>
+    </section>
+
+    <main>
+      <section class="section" id="estoque">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <p class="section__label">Nosso estoque</p>
+              <h2>Veículos em destaque</h2>
+              <p>Modelos revisados, documentação em dia e fotos reais.</p>
+            </div>
+            <a class="section__link" href="#contato">Ver todo o estoque →</a>
+          </div>
+
+          <div class="stock">
+            <article class="vehicle" data-reveal>
+              <div class="vehicle__media">
+                <img src="../assets/concessionaria/veiculo-1.jpg" alt="Chevrolet Camaro 2.0 Turbo" loading="lazy" />
+                <span class="vehicle__badge">Destaque</span>
+              </div>
+              <div class="vehicle__body">
+                <p class="vehicle__tag">Esportivo · Automático</p>
+                <h3>Chevrolet Camaro 2.0 Turbo</h3>
+                <ul class="vehicle__specs">
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>
+                    2022
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                    28.000 km
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83"/></svg>
+                    Gasolina
+                  </li>
+                </ul>
+                <div class="vehicle__footer">
+                  <strong>R$ 289.900</strong>
+                  <div class="vehicle__actions">
+                    <a class="btn btn-outline" href="#contato">Ver detalhes</a>
+                    <a class="btn btn-primary" href="#contato">WhatsApp</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="vehicle" data-reveal>
+              <div class="vehicle__media">
+                <img src="../assets/concessionaria/veiculo-2.jpg" alt="Jeep Compass Longitude" loading="lazy" />
+              </div>
+              <div class="vehicle__body">
+                <p class="vehicle__tag">SUV · Flex</p>
+                <h3>Jeep Compass Longitude</h3>
+                <ul class="vehicle__specs">
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>
+                    2023
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                    15.000 km
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83"/></svg>
+                    Flex
+                  </li>
+                </ul>
+                <div class="vehicle__footer">
+                  <strong>R$ 164.900</strong>
+                  <div class="vehicle__actions">
+                    <a class="btn btn-outline" href="#contato">Ver detalhes</a>
+                    <a class="btn btn-primary" href="#contato">WhatsApp</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="vehicle" data-reveal>
+              <div class="vehicle__media">
+                <img src="../assets/concessionaria/veiculo-3.jpg" alt="Toyota Corolla Altis Hybrid" loading="lazy" />
+                <span class="vehicle__badge vehicle__badge--new">Zero km</span>
+              </div>
+              <div class="vehicle__body">
+                <p class="vehicle__tag">Sedan · Híbrido</p>
+                <h3>Toyota Corolla Altis Hybrid</h3>
+                <ul class="vehicle__specs">
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>
+                    2024
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                    8.000 km
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83"/></svg>
+                    Híbrido
+                  </li>
+                </ul>
+                <div class="vehicle__footer">
+                  <strong>R$ 198.500</strong>
+                  <div class="vehicle__actions">
+                    <a class="btn btn-outline" href="#contato">Ver detalhes</a>
+                    <a class="btn btn-primary" href="#contato">WhatsApp</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="servicos">
+        <div class="container">
+          <div class="section__title">
+            <p class="section__label">Nossos serviços</p>
+            <h2>Tudo para facilitar sua compra</h2>
+            <p>Da escolha do veículo à assinatura do contrato — com suporte em cada etapa.</p>
+          </div>
+
+          <div class="services">
+            <article class="service" data-reveal>
+              <div class="service__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>
+                </svg>
+              </div>
+              <h3>Financiamento</h3>
+              <p>Simule parcelas e aprove crédito em até 48 horas com as melhores taxas.</p>
+            </article>
+            <article class="service" data-reveal>
+              <div class="service__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <h3>Garantia estendida</h3>
+              <p>Planos de proteção para você rodar tranquilo após a compra.</p>
+            </article>
+            <article class="service" data-reveal>
+              <div class="service__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 3h5v5"/><path d="M8 3H3v5"/><path d="M16 21h5v-5"/><path d="M8 21H3v-5"/>
+                </svg>
+              </div>
+              <h3>Troca com troco</h3>
+              <p>Avaliamos seu usado na hora e abatemos o valor na compra do novo.</p>
+            </article>
+            <article class="service" data-reveal>
+              <div class="service__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </div>
+              <h3>Revisão completa</h3>
+              <p>Todos os veículos passam por inspeção mecânica e documental antes da venda.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sobre">
+        <div class="container about">
+          <div class="about__media">
+            <img src="../assets/cover-concessionaria.jpg" alt="Showroom AutoPrime" loading="lazy" />
+            <div class="about__stats">
+              <div>
+                <strong>+800</strong>
+                <span>Veículos vendidos</span>
+              </div>
+              <div>
+                <strong>12</strong>
+                <span>Anos no mercado</span>
+              </div>
+            </div>
+          </div>
+          <div class="about__copy">
+            <p class="section__label">Sobre a AutoPrime</p>
+            <h2>Sua loja de confiança para comprar bem</h2>
+            <p>
+              Há mais de uma década conectando pessoas ao carro certo. Trabalhamos
+              com seminovos e zero km multimarcas, com transparência em cada etapa
+              da negociação.
+            </p>
+            <ul>
+              <li>Histórico veicular verificado</li>
+              <li>Test drive sem compromisso</li>
+              <li>Atendimento personalizado</li>
+            </ul>
+            <a class="btn btn-primary" href="#contato">Conhecer a loja</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="depoimentos">
+        <div class="container">
+          <div class="section__title">
+            <h2>O que nossos clientes dizem</h2>
+            <p>Experiências reais de quem comprou na AutoPrime.</p>
+          </div>
+
+          <div class="testimonials">
+            <article class="testimonial" data-reveal>
+              <p class="testimonial__stars">★★★★★</p>
+              <p>“Comprei meu Compass aqui. Processo transparente, financiamento rápido e carro impecável.”</p>
+              <strong>— André S.</strong>
+            </article>
+            <article class="testimonial" data-reveal>
+              <p class="testimonial__stars">★★★★★</p>
+              <p>“Troquei meu carro antigo e saí com um seminovo zero surpresa. Recomendo demais.”</p>
+              <strong>— Carla M.</strong>
+            </article>
+            <article class="testimonial" data-reveal>
+              <p class="testimonial__stars">★★★★★</p>
+              <p>“Atendimento consultivo de verdade. Me ajudaram a escolher o modelo ideal para a família.”</p>
+              <strong>— Roberto L.</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="container cta-band__inner">
+          <div>
+            <h2>Quer vender seu carro?</h2>
+            <p>Avaliamos seu veículo e fazemos a melhor proposta do mercado.</p>
+          </div>
+          <a class="btn btn-white" href="#contato">Avaliar meu carro</a>
+        </div>
+      </section>
+
+      <section class="section" id="contato">
+        <div class="container contact">
+          <div class="contact__info">
+            <p class="section__label">Contato</p>
+            <h2>Agende sua visita</h2>
+            <p>
+              Preencha o formulário ou fale direto pelo WhatsApp. Nossa equipe
+              responde em poucos minutos.
+            </p>
+            <div class="contact__details">
+              <span>📍 Av. Automóvel, 1500 — São Paulo, SP</span>
+              <span>🕐 Seg–Sáb · 8h às 19h</span>
+              <span>📞 (11) 98765-4321</span>
+            </div>
+          </div>
+
+          <form class="contact__form" action="#">
+            <label>
+              Nome completo
+              <input type="text" placeholder="Seu nome" />
+            </label>
+            <label>
+              Telefone / WhatsApp
+              <input type="tel" placeholder="(11) 90000-0000" />
+            </label>
+            <label>
+              Veículo de interesse
+              <input type="text" placeholder="Ex: Compass 2023" />
+            </label>
+            <label>
+              Mensagem
+              <textarea placeholder="Como podemos ajudar?"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Enviar mensagem</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <strong>AutoPrime</strong>
+          <p>Loja de carros · Seminovos e zero km</p>
+        </div>
+        <p>© 2026 AutoPrime. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>
