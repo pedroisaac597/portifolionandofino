@@ -154,7 +154,6 @@ button {
   display: grid;
   gap: 2.5rem;
   align-items: center;
-  width: 100%;
 }
 
 .banner__tag {

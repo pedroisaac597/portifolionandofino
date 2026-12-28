@@ -24,7 +24,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  document.querySelectorAll("[data-carousel]").forEach(initCarousel);
 });
 
 function ensureResponsiveCss() {
@@ -158,95 +157,3 @@ function isLightColor(color) {
   return luma > 0.72;
 }
 
-function initCarousel(root) {
-  const track = root.querySelector(".showcase-carousel__track");
-  const slides = [...root.querySelectorAll(".showcase-carousel__slide")];
-  const prevBtn = root.querySelector(".showcase-carousel__btn--prev");
-  const nextBtn = root.querySelector(".showcase-carousel__btn--next");
-  const dotsContainer = root.parentElement.querySelector(".showcase-carousel__dots");
-
-  if (!track || slides.length === 0 || !prevBtn || !nextBtn || !dotsContainer) return;
-
-  let index = 0;
-
-  function getSlidesPerView() {
-    const total = slides.length;
-    if (window.innerWidth >= 1024) {
-      if (total >= 4) return 3;
-      if (total >= 2) return 2;
-      return 1;
-    }
-    if (window.innerWidth >= 720) {
-      if (total >= 3) return 2;
-      return 1;
-    }
-    return 1;
-  }
-
-  function getMaxIndex() {
-    return Math.max(0, slides.length - getSlidesPerView());
-  }
-
-  function buildDots() {
-    dotsContainer.innerHTML = "";
-    const total = getMaxIndex() + 1;
-
-    for (let i = 0; i < total; i += 1) {
-      const dot = document.createElement("button");
-      dot.type = "button";
-      dot.className = "showcase-carousel__dot";
-      dot.setAttribute("aria-label", `Ir para o exemplo ${i + 1}`);
-      dot.addEventListener("click", () => {
-        index = i;
-        update();
-      });
-      dotsContainer.appendChild(dot);
-    }
-  }
-
-  function updateDots() {
-    dotsContainer.querySelectorAll(".showcase-carousel__dot").forEach((dot, i) => {
-      dot.classList.toggle("is-active", i === index);
-    });
-  }
-
-  function update() {
-    const perView = getSlidesPerView();
-    const maxIndex = getMaxIndex();
-    root.style.setProperty("--slides-per-view", perView);
-
-    if (index > maxIndex) index = maxIndex;
-
-    const gap = parseFloat(getComputedStyle(track).gap) || 0;
-    const slideWidth = slides[0].offsetWidth + gap;
-    track.style.transform = `translateX(-${index * slideWidth}px)`;
-
-    prevBtn.disabled = index === 0;
-    nextBtn.disabled = index >= maxIndex;
-    updateDots();
-  }
-
-  prevBtn.addEventListener("click", () => {
-    if (index > 0) {
-      index -= 1;
-      update();
-    }
-  });
-
-  nextBtn.addEventListener("click", () => {
-    if (index < getMaxIndex()) {
-      index += 1;
-      update();
-    }
-  });
-
-  window.addEventListener("resize", () => {
-    requestAnimationFrame(() => {
-      buildDots();
-      update();
-    });
-  });
-
-  buildDots();
-  update();
-}

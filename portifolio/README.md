@@ -1,31 +1,17 @@
-﻿# Studio Página — Portifolio de sites
+# Nexo Digital: portfólio de sites
 
-Portifolio comercial para apresentar conceitos de sites a clientes.
+Abra o `index.html` no navegador. Não precisa instalar nada.
 
-## Como abrir
+## Onde mudar cada coisa
 
-Abra o arquivo `index.html` no navegador (duplo clique) ou sirva a pasta com um servidor local.
+| O quê | Onde |
+|---|---|
+| WhatsApp | procure `5561993215114` em todos os arquivos e substitua |
+| Preços e planos | `index.html`, seção `id="precos"` |
+| Dúvidas | `index.html`, seção `id="duvidas"` |
+| Cores | início do `css/main.css`, em `:root` |
+| Telas dos exemplos | `assets/telas/` |
+| Imagem do link no WhatsApp | `assets/compartilhar.jpg` |
+| Endereço do site | `og:url` e `og:image` no topo do `index.html` |
 
-## Páginas
-
-| Página | Arquivo |
-|--------|---------|
-| Portifolio principal | `index.html` |
-| Conceito dentista | `conceitos/dentista.html` |
-| Conceito academia | `conceitos/academia.html` |
-| Conceito loja de roupas | `conceitos/loja-roupas.html` |
-
-## Personalizar para vender
-
-1. Troque **Studio Página** pelo seu nome/marca em `index.html`.
-2. Atualize o link do WhatsApp no botão de contato (`wa.me/55...`).
-3. Nos conceitos, troque nomes fictícios (Sorriso Clara, FORGE, Ateliê Norte) pelos do cliente quando for orçar.
-4. Para PDF: abra cada página no Chrome → Imprimir → Salvar como PDF.
-
-## Próximos conceitos (ideias)
-
-- Restaurante / café
-- Advocacia
-- Salão de beleza
-- Imobiliária
-- Pet shop
+Os exemplos em `conceitos/` usam marcas, telefones e depoimentos fictícios.
