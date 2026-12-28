@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/portifolio/index.html" },
+    { "source": "/:caminho*", "destination": "/portifolio/:caminho*" }
+  ]
+}
